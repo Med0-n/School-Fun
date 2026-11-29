@@ -9,10 +9,10 @@
   { "id": "m-11vp-8", "name": "Salle folle !", "folder": "11VP", "type": "gif", "src": "./meme/11VP/8.gif" },
   { "id": "m-11vp-9", "name": "Soudage des mines", "folder": "11VP", "type": "gif", "src": "./meme/11VP/9.gif" },
   { "id": "m-11vp-10", "name": "Mme Scheurer et son IA", "folder": "11VP", "type": "img", "src": "./meme/11VP/10.jpeg" },
-  { "id": "m-11vp-11", "name": "La composition de la feuille de doléance !", "folder": "11VP", "type": "img", "src": "./composition_doléances.jpeg" },
-  { "id": "m-11vp-12", "name": "Copycats dans Kahoot", "folder": "11VP", "type": "img", "src": "./copycat_kahoot.jpeg" },
-  { "id": "m-11vp-13", "name": "La phrase sacrée", "folder": "11VP", "type": "img", "src": "./la_theorie.jpeg" },
-  { "id": "m-11vp-14", "name": "Sabrina à 5km de chez toi", "folder": "11VP", "type": "gif", "src": "./sabrina_5km_en_classe.gif" },
+  { "id": "m-11vp-11", "name": "La composition de la feuille de doléance !", "folder": "11VP", "type": "img", "src": "./meme/11VP/composition_doléances.jpeg" },
+  { "id": "m-11vp-12", "name": "Copycats dans Kahoot", "folder": "11VP", "type": "img", "src": "./meme/11VP/copycat_kahoot.jpeg" },
+  { "id": "m-11vp-13", "name": "La phrase sacrée", "folder": "11VP", "type": "img", "src": "./meme/11VP/la_theorie.jpeg" },
+  { "id": "m-11vp-14", "name": "Sabrina à 5km de chez toi", "folder": "11VP", "type": "gif", "src": "./meme/11VP/sabrina_5km_en_classe.gif" },
 
   { "id": "m-hp-1", "name": "Alexandre dévasté", "folder": "HP", "type": "img", "src": "./meme/HP/1.jpeg" },
   { "id": "m-hp-2", "name": "Bovard VS Ebola", "folder": "HP", "type": "img", "src": "./meme/HP/2.jpeg" },
@@ -31,12 +31,12 @@
   { "id": "m-hp-15", "name": "La porte aux Wingdings", "folder": "HP", "type": "img", "src": "./meme/HP/15.jpeg" },
   { "id": "m-hp-16", "name": "Bouselouf", "folder": "HP", "type": "img", "src": "./meme/HP/16.png" },
   { "id": "m-hp-17", "name": "Halouf", "folder": "HP", "type": "img", "src": "./meme/HP/17.png" },
-  { "id": "m-hp-18", "name": "Léo et Medin", "folder": "HP", "type": "img", "src": "./leo_et_medin.jpeg" },
-  { "id": "m-hp-19", "name": "Mauvais YTP !!!", "folder": "HP", "type": "gif", "src": "./mauvais_ytp.gif" },
-  { "id": "m-hp-20", "name": "Nerit et son AI slop", "folder": "HP", "type": "gif", "src": "./nerit_ai_slop.gif" },
+  { "id": "m-hp-18", "name": "Léo et Medin", "folder": "HP", "type": "img", "src": "./meme/HP/leo_et_medin.jpeg" },
+  { "id": "m-hp-19", "name": "Mauvais YTP !!!", "folder": "HP", "type": "gif", "src": "./meme/HP/mauvais_ytp.gif" },
+  { "id": "m-hp-20", "name": "Nerit et son AI slop", "folder": "HP", "type": "gif", "src": "./meme/HP/nerit_ai_slop.gif" },
 
   { "id": "m-ult-1", "name": "Baston + Incendie", "folder": "Ultérieur", "type": "img", "src": "./meme/Ulterieur/1.jpeg" },
-  { "id": "m-ult-2", "name": "100 Copies le jour d'après", "folder": "Ultérieur", "type": "img", "src": "./100copies_jour_dapres.jpeg" },
-  { "id": "m-ult-3", "name": "Alerte à la bombe... vraiment ?", "folder": "Ultérieur", "type": "img", "src": "./alerte_a_la_bombe_vraie.jpeg" },
-  { "id": "m-ult-4", "name": "Hibernation à De Budé", "folder": "Ultérieur", "type": "img", "src": "./hibernation_debude.jpeg" }
+  { "id": "m-ult-2", "name": "100 Copies le jour d'après", "folder": "Ultérieur", "type": "img", "src": "./meme/Ulterieur/100copies_jour_dapres.jpeg" },
+  { "id": "m-ult-3", "name": "Alerte à la bombe... vraiment ?", "folder": "Ultérieur", "type": "img", "src": "./meme/Ulterieur/alerte_a_la_bombe_vraie.jpeg" },
+  { "id": "m-ult-4", "name": "Hibernation à De Budé", "folder": "Ultérieur", "type": "img", "src": "./meme/Ulterieur/hibernation_debude.jpeg" }
 ]
