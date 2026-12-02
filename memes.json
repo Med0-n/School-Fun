@@ -53,5 +53,5 @@
   { "id": "m-ult-2", "name": "100 Copies le jour d'après", "folder": "Ultérieur", "type": "img", "src": "./meme/Ulterieur/100copies_jour_dapres.jpeg" },
   { "id": "m-ult-3", "name": "Alerte à la bombe... vraiment ?", "folder": "Ultérieur", "type": "img", "src": "./meme/Ulterieur/alerte_a_la_bombe_vraie.jpeg" },
   { "id": "m-ult-4", "name": "Hibernation à De Budé", "folder": "Ultérieur", "type": "img", "src": "./meme/Ulterieur/hibernation_debude.jpeg" },
-  { "id": "m-ult-5", "name": "J'ai rien dit, il est un génie...", "folder": "Ultérieur", "type": "img", "src": "./meme/Ulterieur/cest_un_génie_en_fait.jpeg" }
+  { "id": "m-ult-5", "name": "J'ai rien dit, il est un génie...", "folder": "Ultérieur", "type": "img", "src": "./meme/Ulterieur/cest_un_génie_enfait.jpeg" }
 ]
